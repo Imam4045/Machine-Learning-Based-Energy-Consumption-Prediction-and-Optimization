@@ -6,19 +6,19 @@ A machine learning project that predicts server power consumption from hardware,
 
 ## 📑 Table of Contents
 
-1. [Project Objectives](#-project-objectives)
-2. [Dataset](#-dataset)
-3. [Data Preparation](#-data-preparation)
-4. [Project Workflow](#-project-workflow)
-5. [Regression Models and Results](#-regression-models-and-results)
-6. [Model Explainability with SHAP](#-model-explainability-with-shap)
-7. [Energy-Aware Workload Scheduling](#-energy-aware-workload-scheduling)
-8. [Tools and Libraries](#-tools-and-libraries)
-9. [Environment Setup](#-environment-setup)
-10. [How to Run](#-how-to-run)
-11. [Main Findings](#-main-findings)
-12. [Limitations and Future Work](#-limitations-and-future-work)
-13. [License](#-license)
+- [Project Objectives](#-project-objectives)
+- [Dataset](#-dataset)
+- [Data Preparation](#-data-preparation)
+- [Project Workflow](#-project-workflow)
+- [Regression Models and Results](#-regression-models-and-results)
+- [Model Explainability with SHAP](#-model-explainability-with-shap)
+- [Energy-Aware Workload Scheduling](#-energy-aware-workload-scheduling)
+- [Tools and Libraries](#-tools-and-libraries)
+- [Environment Setup](#-environment-setup)
+- [How to Run](#-how-to-run)
+- [Main Findings](#-main-findings)
+- [Limitations and Future Work](#-limitations-and-future-work)
+- [License](#-license)
 
 ---
 
