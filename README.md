@@ -108,39 +108,42 @@ The training period ends on **May 11, 2019**. The validation period ends on **Ma
 
 ## 🧭 Project Workflow
 
-```text
-                  Server Monitoring Dataset
-                            │
-                            ▼
-                    Dataset Exploration
-                            │
-                            ▼
-                     Data Preparation
-             (Cleaning, Feature Engineering,
-                   Missing-Value Handling)
-                            │
-                            ▼
-                 Chronological Data Split
-                      (70 / 15 / 15)
-                            │
-                            ▼
-                   Train Five Regressors
-                            │
-                            ▼
-                    Validation Comparison
-                 (MAE, RMSE, and R² Score)
-                            │
-                            ▼
-                    Selected Model: XGBoost
-                       /           \
-                      ▼             ▼
-                Test Evaluation   SHAP Analysis
-                       \           /
-                            ▼
-                 Workload Scheduling Simulation
-                            │
-                            ▼
-               Power and Energy Estimate Comparison
+## Project Workflow
+
+```mermaid
+flowchart TD
+    A(["Server Monitoring Dataset"]) --> B["Dataset Exploration"]
+    B --> C["Data Preprocessing<br/>Cleaning • Imputation • Feature Engineering"]
+    C --> D["Chronological Data Splitting<br/>70% Training • 15% Validation • 15% Testing"]
+
+    D --> E["Model Training & Comparison"]
+
+    E --> F["Linear Regression"]
+    E --> G["Decision Tree"]
+    E --> H["Random Forest"]
+    E --> I["XGBoost"]
+    E --> J["MLP Regressor"]
+
+    F --> K["Model Evaluation<br/>MAE • RMSE • R² Score"]
+    G --> K
+    H --> K
+    I --> K
+    J --> K
+
+    K --> L(["Best Model: XGBoost"])
+
+    L --> M["SHAP Explainability"]
+    L --> N["Test Set Evaluation"]
+
+    M --> O["Energy-Aware Workload Allocation"]
+    N --> O
+
+    O --> P["Scheduling Strategy Comparison"]
+    P --> Q["Energy Consumption & Resource Evaluation"]
+
+    style A fill:#2563eb,color:#fff,stroke:#1d4ed8
+    style L fill:#15803d,color:#fff,stroke:#166534
+    style Q fill:#7c3aed,color:#fff,stroke:#6d28d9
 ```
 
 ---
