@@ -196,7 +196,7 @@ Five regression algorithms are trained to predict `Power`:
 4. XGBoost Regressor
 5. MLP Regressor
 
-### 📊 Validation Results
+## Validation Results
 
 The following results are taken from the notebook's validation evaluation.
 
@@ -210,7 +210,7 @@ The following results are taken from the notebook's validation evaluation.
 
 XGBoost produced the lowest validation MAE and RMSE and the highest validation R² score. It was selected for the final test evaluation and the subsequent SHAP analysis.
 
-### 🏆 XGBoost Test Performance
+## XGBoost Test Performance
 
 The selected model was evaluated on the held-out test set, which was not used during model training or validation.
 
@@ -244,7 +244,7 @@ XGBRegressor(
 
 ---
 
-## 🧠 Model Explainability with SHAP
+## 🔬 Model Explainability with SHAP
 
 **SHAP (SHapley Additive exPlanations)** is used to interpret the selected XGBoost model and understand how different input features contribute to its predictions.
 
@@ -273,7 +273,7 @@ Four scheduling strategies are evaluated:
 
 The simulation applies maximum CPU and RAM utilization limits of **80%**.
 
-### 🔍 High-Workload Scheduling Comparison
+## High-Workload Scheduling Comparison
 
 | Strategy | Active Servers | Inactive Servers | Predicted Power (W) |
 |---|---:|---:|---:|
@@ -282,7 +282,7 @@ The simulation applies maximum CPU and RAM utilization limits of **80%**.
 | First Fit Decreasing | 25 | 31 | 31,173.938 |
 | **XGBoost Energy-Aware** | **53** | **3** | **30,985.104** |
 
-### 🔋 Estimated Energy: High Workload
+## Estimated Energy: High Workload
 
 Energy is estimated from predicted power over the dataset's **10-minute sampling interval**.
 
@@ -295,7 +295,7 @@ Energy is estimated from predicted power over the dataset's **10-minute sampling
 
 For the high-workload scenario, XGBoost Energy-Aware Scheduling gives the lowest estimated energy use. This is an estimated reduction of **98.412 Wh (1.870%)** compared with the model-predicted Existing Allocation baseline.
 
-### 📈 Different Workload Conditions
+## Different Workload Conditions
 
 The notebook evaluates three hypothetical workload levels by scaling the CPU and RAM demands of the 659 workloads:
 
@@ -361,7 +361,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
 
 ---
 
-## ▶️ How to Run
+## 🚀 How to Run
 
 1. Clone or download this repository.
 2. Open the notebook in Jupyter Notebook, JupyterLab, or Kaggle Notebook.
@@ -371,7 +371,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
 
 ---
 
-## 📌 Main Findings
+## 📍 Main Findings
 
 1. The processed dataset contains **1,103,432 records** from **63 servers**.
 2. The prediction model uses **16 input features** related to CPU, temperature, memory, network activity, workload, and time.
@@ -399,14 +399,12 @@ Possible next steps include:
 
 ---
 
-## 📜 License
+## 🔒 License
 
 This project is licensed under the [MIT License](./LICENSE).
 
 ---
 
-## ✉️ Contact
+## 📧 Contact
 
-For questions, suggestions, or project-related discussions, feel free to contact:
-
-**Email:** [abdullahasan220618@gmail.com](mailto:abdullahasan220618@gmail.com)
+If you have any questions or concerns, please don't hesitate to contact me via email at imam220826@gmail.com
