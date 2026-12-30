@@ -108,43 +108,81 @@ The training period ends on **May 11, 2019**. The validation period ends on **Ma
 
 ## 🧭 Project Workflow
 
-## Project Workflow
+```text
+  PHASE 1: DATA PREPARATION
+  ─────────────────────────────────────
+       Server Monitoring Dataset
+                  │
+                  ▼
+          Dataset Exploration
+                  │
+                  ▼
+          Data Preprocessing
+                  │
+                  ▼
+       Chronological Data Split
+             (70/15/15)
+                  │
+                  ▼
 
-```mermaid
-flowchart TD
-    A(["Server Monitoring Dataset"]) --> B["Dataset Exploration"]
-    B --> C["Data Preprocessing<br/>Cleaning • Imputation • Feature Engineering"]
-    C --> D["Chronological Data Splitting<br/>70% Training • 15% Validation • 15% Testing"]
+  PHASE 2: MODEL DEVELOPMENT
+  ─────────────────────────────────────
+             Model Training
+                  │
+       ┌──────────┼───────────┐
+       │          │           │
+       ▼          ▼           ▼
+   Linear     Decision     Random
+ Regression    Tree        Forest
+       │          │           │
+       └──────────┼───────────┘
+                  │
+          ┌───────┴────────┐
+          ▼                ▼
+       XGBoost          MLP Regressor
+          │                │
+          └───────┬────────┘
+                  ▼
+        Validation Comparison
+           (MAE, RMSE, R²)
+                  │
+                  ▼
+         Selected Model: XGBoost
+                  │
+          ┌───────┴────────┐
+          ▼                ▼
+     Test Evaluation   SHAP Explainability
+          │                │
+          └───────┬────────┘
+                  ▼
 
-    D --> E["Model Training & Comparison"]
-
-    E --> F["Linear Regression"]
-    E --> G["Decision Tree"]
-    E --> H["Random Forest"]
-    E --> I["XGBoost"]
-    E --> J["MLP Regressor"]
-
-    F --> K["Model Evaluation<br/>MAE • RMSE • R² Score"]
-    G --> K
-    H --> K
-    I --> K
-    J --> K
-
-    K --> L(["Best Model: XGBoost"])
-
-    L --> M["SHAP Explainability"]
-    L --> N["Test Set Evaluation"]
-
-    M --> O["Energy-Aware Workload Allocation"]
-    N --> O
-
-    O --> P["Scheduling Strategy Comparison"]
-    P --> Q["Energy Consumption & Resource Evaluation"]
-
-    style A fill:#2563eb,color:#fff,stroke:#1d4ed8
-    style L fill:#15803d,color:#fff,stroke:#166534
-    style Q fill:#7c3aed,color:#fff,stroke:#6d28d9
-```
+  PHASE 3: ENERGY OPTIMIZATION
+  ─────────────────────────────────────
+        Simulated VM Workloads
+                  │
+                  ▼
+        Workload Allocation
+                  │
+       ┌──────────┼───────────┐
+       ▼          ▼           ▼
+   Existing    Round      First Fit
+  Allocation   Robin      Decreasing
+       │          │           │
+       └──────────┼───────────┘
+                  │
+                  ▼
+       XGBoost Energy-Aware
+            Scheduling
+                  │
+                  ▼
+       Scheduling Performance
+              Comparison
+                  │
+                  ▼
+       Energy & Resource Analysis
+                  │
+                  ▼
+        CPU/RAM Constraint Checks
 
 ---
 
