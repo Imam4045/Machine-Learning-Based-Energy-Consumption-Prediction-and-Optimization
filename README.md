@@ -36,7 +36,7 @@ The project aims to:
 
 ---
 
-## 📁 Dataset
+## 📊 Dataset
 
 This project uses **`dataset2_combined.csv`**, a server-monitoring dataset containing hardware information, resource utilization, workload activity, timestamps, and power measurements.
 
@@ -78,7 +78,7 @@ The `Series` and `Time` columns are kept for server identification and time trac
 
 ---
 
-## 🧹 Data Preparation
+## 🔧 Data Preparation
 
 The notebook applies the following preparation steps:
 
@@ -91,7 +91,7 @@ The notebook applies the following preparation steps:
 7. Fill missing predictor values using each server's training-set median, using the overall training median when a server-specific value is unavailable.
 8. Fit `StandardScaler` on the training data and use it to transform the validation and test data.
 
-### ⏳ Chronological Data Split
+## Chronological Data Split
 
 The split is performed using unique timestamps. This preserves the time sequence and prevents later observations from being randomly mixed into earlier datasets.
 
