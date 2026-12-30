@@ -19,7 +19,6 @@ A machine learning project that predicts server power consumption from hardware,
 11. [Main Findings](#-main-findings)
 12. [Limitations and Future Work](#-limitations-and-future-work)
 13. [License](#-license)
-14. [Contact](#-contact)
 
 ---
 
