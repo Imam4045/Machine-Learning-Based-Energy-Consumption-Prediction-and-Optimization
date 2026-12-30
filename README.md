@@ -4,7 +4,7 @@ A machine learning project that predicts server power consumption from hardware,
 
 ---
 
-## 🗂️ Table of Contents
+## 📑 Table of Contents
 
 1. [Project Objectives](#-project-objectives)
 2. [Dataset](#-dataset)
