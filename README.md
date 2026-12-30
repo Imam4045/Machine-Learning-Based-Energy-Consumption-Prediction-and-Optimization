@@ -1,8 +1,6 @@
-# ⚡ Machine Learning-Based Energy Consumption Prediction and Optimization
+# 🔋 Machine Learning-Based Energy Consumption Prediction and Optimization
 
 A machine learning project that predicts server power consumption from hardware, resource-utilization, and workload-related data. It also explores energy-aware workload allocation through simulation. Five regression models are compared, the selected XGBoost model is interpreted with SHAP, and four scheduling strategies are evaluated under CPU and RAM capacity limits.
-
-> **Project focus:** Predict server power consumption, understand the factors behind the predictions, and investigate how workload placement may affect estimated energy use.
 
 ---
 
